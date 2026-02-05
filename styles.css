@@ -1,0 +1,90 @@
+body {
+ background-color: aliceblue;
+ height: 100vh;
+ display: flex;
+ justify-content: center;
+ align-items: center;
+ font-family: Arial, Helvetica, sans-serif;
+}
+
+.container {
+  display: flex;  
+  background: white;
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 1);
+}
+
+.result-card {
+    width:320px ;
+    padding: 40px 30px ;
+    color: white;
+    text-align: center;
+    background: linear-gradient(180deg, #6a5cff, #2f29cc);
+}
+
+.circle {   
+    width: 150px;
+    height: 150px;
+    margin: 0 auto 25px;
+    border-radius: 50%;
+    background: rgba(0,0,0,0.2);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.score { 
+    font-size: 60px;
+    font-weight: bold;
+}
+
+.of {
+    opacity: 7;
+}
+
+.summary-card {
+ width: 320px;
+ padding: 40px 30px ;
+}
+
+.item {
+ display: flex;
+ justify-content: space-between;
+ padding: 15px;
+ border-radius: 10px;
+ margin-bottom: 15px;
+ font-size: 14px;
+}
+.reaction {
+ background: #ebcbb5;
+ color: #b11616;
+}
+
+.memory {
+    background: #eedfaffd;
+    color: #755c0a;
+}
+
+.verbal {
+background: #bcdfb3;
+color: #115a08fd;
+}
+
+.visual {
+ background: #d3b9e4fd;
+ color: #764bd8;
+}
+
+button {
+width: 100%;
+padding: 15px;
+border: none;
+border-radius: 30px;
+background: #2e3756;
+color: white;
+font-size: 16px;
+cursor: pointer;
+margin-top: 10px;
+}
